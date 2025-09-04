@@ -1,0 +1,86 @@
+body {
+  background-color: #212121;
+  color: #fff;
+  font-family: sans-serif;
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding-top: 2rem;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 500px;
+  margin: 2.5rem auto;
+  padding: 2rem 1.5rem;
+  background-color: #1f2937;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  color: #f97316;
+}
+
+
+.title {
+  color: #ffffff;
+  text-align: center;
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+
+.input-group {
+  display: flex;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+  margin-bottom: 1rem;
+}
+
+
+.password-display {
+  outline: none;
+  width: 100%;
+  padding: 0.5rem 1rem;
+  font-size: 1rem;
+  border: none;
+  color: #333; 
+}
+
+
+.copy-btn {
+  outline: none;
+  border: none;
+  background-color: #1d4ed8; 
+  color: white;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  flex-shrink: 0; 
+  transition: background-color 0.2s ease;
+}
+
+.copy-btn:hover {
+  background-color: #2563eb; 
+}
+
+
+.controls-container {
+  display: flex;
+  gap: 1rem; 
+  font-size: 0.875rem;
+  flex-wrap: wrap; 
+}
+
+
+.control-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem; 
+}
+
+
+.slider {
+  cursor: pointer;
+}
